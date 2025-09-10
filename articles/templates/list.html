@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Articles</h2>
+<ul>
+  {% for article in articles %}
+    <li>{{ article.title }} by {{ article.author.username }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}

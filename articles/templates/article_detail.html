@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ article.title }}</h1>
+<p><em>By {{ article.author.username }}</em></p>
+<div>{{ article.body|linebreaks }}</div>
+{% endblock %}
